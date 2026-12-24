@@ -1,6 +1,6 @@
 # Lab 8 Git : Introduction à Docker — Création, exécution et gestion des conteneurs
 
-Dépôt : `https://github.com/lahsainiyassine/lab8-git`
+
 
 Mise en œuvre complète des commandes Docker du Lab 8 : cycle de vie (`pull`, `run -d`, `ps`, `stop`, `rm`), mapping de ports (`-p`), persistance par volume nommé et bind mount (`site/index.html`), inspection, logs et `exec`.
 
